@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T00:54:49.391464+00:00",
+  "lastUpdated": "2026-12-18T06:04:32.111896+00:00",
   "events": [
     {
       "title": "CPI m/m",
@@ -130,14 +130,14 @@
     {
       "title": "BOJ Policy Rate",
       "currency": "JPY",
-      "eventTimeUtc": "2026-12-18T03:30:00Z",
+      "eventTimeUtc": "2026-12-18T02:53:00Z",
       "impact": "High",
       "source": "ForexFactory"
     },
     {
       "title": "Monetary Policy Statement",
       "currency": "JPY",
-      "eventTimeUtc": "2026-12-18T03:30:00Z",
+      "eventTimeUtc": "2026-12-18T02:53:00Z",
       "impact": "High",
       "source": "ForexFactory"
     },
