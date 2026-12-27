@@ -1,31 +1,10 @@
 {
-  "lastUpdated": "2026-12-27T05:36:22.665382+00:00",
+  "lastUpdated": "2026-12-27T12:04:31.876278+00:00",
   "events": [
     {
-      "title": "GDP m/m",
-      "currency": "CAD",
-      "eventTimeUtc": "2026-12-23T13:30:00Z",
-      "impact": "High",
-      "source": "ForexFactory"
-    },
-    {
-      "title": "Core PCE Price Index m/m",
+      "title": "FOMC Meeting Minutes",
       "currency": "USD",
-      "eventTimeUtc": "2026-12-23T13:30:00Z",
-      "impact": "High",
-      "source": "ForexFactory"
-    },
-    {
-      "title": "Final GDP q/q",
-      "currency": "USD",
-      "eventTimeUtc": "2026-12-23T13:30:00Z",
-      "impact": "High",
-      "source": "ForexFactory"
-    },
-    {
-      "title": "BOJ Gov Ueda Speaks",
-      "currency": "JPY",
-      "eventTimeUtc": "2026-12-24T03:44:00Z",
+      "eventTimeUtc": "2026-12-30T19:00:00Z",
       "impact": "High",
       "source": "ForexFactory"
     }
